@@ -1,4 +1,4 @@
-import './index.css'
+import React from 'react';
 import ForestsLanding from './modules/forests/ForestsLanding'
 
 function App() {
